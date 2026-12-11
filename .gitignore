@@ -1,0 +1,4 @@
+# WordPress application password and server approval hashes stay on the machine.
+.cursor/mcp.json
+.cursor/mcp-approvals.json
+/mcp-approvals.json
